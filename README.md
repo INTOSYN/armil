@@ -1,0 +1,2 @@
+- Website: [https://intosyn.github.io/armil/](https://intosyn.github.io/armil/)
+- Paper: *Armil: Verifiable Recursive Self-Improvement of AI Infrastructure*, arXiv:2612.11567 — [https://arxiv.org/abs/2612.11567](https://arxiv.org/abs/2612.11567)
